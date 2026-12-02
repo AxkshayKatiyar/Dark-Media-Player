@@ -18,11 +18,12 @@ jobs:
     steps:
       - name: Download release exe
         run: |
-          mkdir -p _site/v1.1.11 _site/v1.1.11-r2
-          curl -fL -o _site/v1.1.11-r2/DarkMediaPlayer-Setup-v1.1.11.exe \
+          mkdir -p _site/v1.1.11 _site/v1.1.11-r2 _site/v1.1.11-r3
+          curl -fL -o _site/v1.1.11-r3/DarkMediaPlayer-Setup-v1.1.11.exe \
             "https://github.com/AxkshayKatiyar/Dark-Media-Player/releases/download/v1.1.11/DarkMediaPlayer-Setup-v1.1.11.exe"
-          cp _site/v1.1.11-r2/DarkMediaPlayer-Setup-v1.1.11.exe _site/v1.1.11/DarkMediaPlayer-Setup-v1.1.11.exe
-          ls -lh _site/v1.1.11-r2/
+          cp _site/v1.1.11-r3/DarkMediaPlayer-Setup-v1.1.11.exe _site/v1.1.11/DarkMediaPlayer-Setup-v1.1.11.exe
+          cp _site/v1.1.11-r3/DarkMediaPlayer-Setup-v1.1.11.exe _site/v1.1.11-r2/DarkMediaPlayer-Setup-v1.1.11.exe
+          ls -lh _site/v1.1.11-r3/
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
