@@ -18,7 +18,7 @@ jobs:
     steps:
       - name: Download release exe
         run: |
-          mkdir -p _site/v1.1.11 _site/v1.1.11-r2 _site/v1.1.11-r3 _site/v1.1.12 _site/v1.2.3 _site/v1.2.7
+          mkdir -p _site/v1.1.11 _site/v1.1.11-r2 _site/v1.1.11-r3 _site/v1.1.12 _site/v1.2.3 _site/v1.2.7 _site/v1.2.7-r2
           curl -fL -o _site/v1.1.11-r3/DarkMediaPlayer-Setup-v1.1.11.exe \
             "https://github.com/AxkshayKatiyar/Dark-Media-Player/releases/download/v1.1.11/DarkMediaPlayer-Setup-v1.1.11.exe"
           cp _site/v1.1.11-r3/DarkMediaPlayer-Setup-v1.1.11.exe _site/v1.1.11/DarkMediaPlayer-Setup-v1.1.11.exe
@@ -27,9 +27,10 @@ jobs:
             "https://github.com/AxkshayKatiyar/Dark-Media-Player/releases/download/v1.1.12/DarkMediaPlayer-Setup-v1.1.12.exe"
           curl -fL -o _site/v1.2.3/DarkMediaPlayer-Setup-v1.2.3.exe \
             "https://github.com/AxkshayKatiyar/Dark-Media-Player/releases/download/v1.2.3/DarkMediaPlayer-Setup-v1.2.3.exe"
-          curl -fL -o _site/v1.2.7/DarkMediaPlayer-Setup-v1.2.7.exe \
+          curl -fL -o _site/v1.2.7-r2/DarkMediaPlayer-Setup-v1.2.7.exe \
             "https://github.com/AxkshayKatiyar/Dark-Media-Player/releases/download/v1.2.7/DarkMediaPlayer-Setup-v1.2.7.exe"
-          ls -lh _site/v1.1.11-r3/ _site/v1.1.12/ _site/v1.2.3/ _site/v1.2.7/
+          cp _site/v1.2.7-r2/DarkMediaPlayer-Setup-v1.2.7.exe _site/v1.2.7/DarkMediaPlayer-Setup-v1.2.7.exe
+          ls -lh _site/v1.1.11-r3/ _site/v1.1.12/ _site/v1.2.3/ _site/v1.2.7/ _site/v1.2.7-r2/
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
